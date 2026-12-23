@@ -13,6 +13,25 @@
   "ios": null,
   "releases": [
     {
+      "version": "0.0.3",
+      "build": 3,
+      "date": "2026-12-23",
+      "channel": "stable",
+      "apk": {
+        "name": "marivo-0.0.3.apk",
+        "size": 41720662,
+        "sha256": "21ed046b47c235ac370d7590e965ba80fe4174fa3da6684e283758f3d71f8173"
+      },
+      "notes": {
+        "zh": "• 修改浅水锚操作逻辑",
+        "en": "• Updated shallow-water anchor control logic",
+        "ru": "• Обновлена логика управления мелководным якорем",
+        "ja": "• シャローアンカーの操作ロジックを変更",
+        "pt": "• Atualizada a lógica de controle da âncora para águas rasas",
+        "es": "• Actualizada la lógica de control del ancla para aguas poco profundas"
+      }
+    },
+    {
       "version": "0.0.2",
       "build": 2,
       "date": "2026-11-18",
